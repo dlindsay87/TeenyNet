@@ -1,4 +1,17 @@
-#include "mlp_trainer.h"
+#include "data_gen.h"
+
+int main(int argc, char *argv[])
+{
+	if (argc == 1)
+		create_br_set(4, 2, 2, 1);
+	else
+		create_br_set(atoi(argv[1]), atoi(argv[2]), atoi(argv[3]),
+			      atoi(argv[4]));
+}
+
+/*#include "mlp_trainer.h"
+
+
 
 static void create_br_set(float *X, float *y, size_t mod, size_t n,
 			  size_t features);
@@ -103,4 +116,4 @@ static void create_xor_set(float *X, float *y, size_t n, size_t features)
 
 		y[i] = (float)h;
 	}
-}
+}*/
