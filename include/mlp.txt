@@ -9,6 +9,8 @@
 #include "mlp_functions.h"
 
 typedef struct MultiLayerPerceptron {
+	pcg32_random_t rng;
+
 	size_t num_inputs;
 	size_t num_neurons;
 	size_t num_outputs;

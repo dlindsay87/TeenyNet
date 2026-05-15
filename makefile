@@ -45,4 +45,4 @@ clean:
 	rm -rf $(BUILD_DIR) $(TARGET)
 
 val:
-	valgrind --leak-check=full --log-file="valgrind_log.txt" -s ./$(TARGET)
+	valgrind --leak-check=full --track-origins=yes --log-file="valgrind_log.txt" -s ./$(TARGET)
